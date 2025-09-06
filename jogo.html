@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Show do Milhão – Jogo</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg">
+  <header class="topbar">
+    <div class="topbar-left">
+      <span class="pill">Jogador: <strong id="nomeJogador">—</strong></span>
+      <span class="pill">Pergunta <strong id="numPergunta">1</strong>/15</span>
+      <span class="pill">Acertos: <strong id="acertos">0</strong></span>
+      <span class="pill">Prêmio: <strong id="premioAtual">R$ 0,00</strong></span>
+    </div>
+    <div class="topbar-right">
+      <span class="pill accent">Tempo</span>
+      <div class="timer">
+        <div id="timerBar" class="timer-bar"></div>
+        <span id="timerText" class="timer-text">30s</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="game layout fade-in">
+    <div class="presenter">
+      <img src="assets/images/corinthiano.png" alt="Apresentador Vítor Eduardo"/>
+      <div class="bubble">
+        <p class="bubble-title">Apresentação: <strong>Vítor Eduardo</strong></p>
+        <p id="enunciado" class="question">Carregando pergunta...</p>
+      </div>
+    </div>
+
+    <section class="answers">
+      <button class="option" data-alt="A" id="btnA">A)</button>
+      <button class="option" data-alt="B" id="btnB">B)</button>
+      <button class="option" data-alt="C" id="btnC">C)</button>
+      <button class="option" data-alt="D" id="btnD">D)</button>
+
+      <div class="nav">
+        <button id="proxima" class="btn primary" disabled>Próxima</button>
+        <a class="btn ghost" href="index.html">Desistir</a>
+      </div>
+
+      <div id="feedback" class="feedback"></div>
+    </section>
+  </main>
+
+  <!-- Seus bancos de perguntas (NÃO MEXER) -->
+  <script src="js/perguntas-faceis.js"></script>
+  <script src="js/perguntas-medias.js"></script>
+  <script src="js/perguntas-dificeis.js"></script>
+
+  <!-- Lógica do jogo -->
+  <script src="js/jogo.js"></script>
+</body>
+</html>

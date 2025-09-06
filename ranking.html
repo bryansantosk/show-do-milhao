@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Show do Milhão – Ranking</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg">
+  <main class="container fade-in">
+    <section class="card">
+      <h2>Ranking Geral</h2>
+      <p class="muted">Ordenado por dinheiro &rarr; acertos &rarr; tempo (mais rápido ganha o desempate)</p>
+
+      <div class="table-wrap">
+        <table class="table" id="tabela">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Nome</th>
+              <th>Acertos</th>
+              <th>Tempo (s)</th>
+              <th>Dinheiro</th>
+              <th>Data</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="actions">
+        <a class="btn ghost" href="index.html">Voltar</a>
+        <button id="limpar" class="btn danger">Limpar Ranking</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/ranking.js"></script>
+</body>
+</html>
